@@ -1,19 +1,19 @@
 Please look for screenshots here
 
 ## 1. Login
-![Login](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-09-52.png)
+![Login](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-09-52.jpg)
 
 ## 2. Inbox
-![Inbox](https://drive.google.com/open?id=0B9fLfC3D3rCBTDg0bEhrczcyZ1E)
+![Inbox](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-10-21.jpg)
 
 ## 3. Register
-![Register](https://drive.google.com/open?id=0B9fLfC3D3rCBZktVS3pScGFkN2s)
+![Register](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-11-11.jpg)
 
 ## 4. Selecting recipient
-![Selecting Recipient](https://drive.google.com/open?id=0B9fLfC3D3rCBSnBZVDNCMXp2ZU0)
+![Selecting Recipient](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-11-50.jpg)
 
 ## 5. Selecting Region
-![Selecting Region](https://drive.google.com/open?id=0B9fLfC3D3rCBSklsNFUzU01jMEE)
+![Selecting Region](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-12-09.jpg)
 
 ## 6. Compose Message
 ![Compose](https://drive.google.com/open?id=0B9fLfC3D3rCBVDQtc2tsS20tSGs)
