@@ -19,10 +19,10 @@ Please look for screenshots here
 ![Compose](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-12-42.jpg)
 
 ## 7. Reading a Message
-![Reading a Message](https://drive.google.com/open?id=0B9fLfC3D3rCBUmRUX3hZSjdwQ1U)
+![Reading a Message](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-16-47.jpg)
 
 ## 8. Reply a Message
-![Reply Message](https://drive.google.com/open?id=0B9fLfC3D3rCBT1Rqd1Y2VEp3cFk)
+![Reply Message](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-16-58.jpg)
 
 ## 9. Delete a Message
 ![Delete Message](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-18-00.jpg)
