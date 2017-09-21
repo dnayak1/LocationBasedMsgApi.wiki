@@ -1,7 +1,7 @@
 Please look for screenshots here
 
 ## 1. Login
-![Login](https://drive.google.com/open?id=0B9fLfC3D3rCBOVFqOTRkdW1xNVE)
+![Login](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-09-52.png)
 
 ## 2. Inbox
 ![Inbox](https://drive.google.com/open?id=0B9fLfC3D3rCBTDg0bEhrczcyZ1E)
