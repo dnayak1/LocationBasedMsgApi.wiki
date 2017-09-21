@@ -8,6 +8,6 @@ On reaching the region, the application will automatically trigger the unlock me
 ## Security
 Application's each operational request is authenticated by using jwt tokens which are stored in application's shared preference once the user logs in. The token is deleted once the user signs out of the application
 
-
-
+## LINKS-
+[Discover Features](https://github.com/dnayak1/LocationBasedMsgApi/wiki/Features)
 
