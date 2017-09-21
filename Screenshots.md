@@ -16,7 +16,7 @@ Please look for screenshots here
 ![Selecting Region](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-12-09.jpg)
 
 ## 6. Compose Message
-![Compose](https://drive.google.com/open?id=0B9fLfC3D3rCBVDQtc2tsS20tSGs)
+![Compose](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-12-42.jpg)
 
 ## 7. Reading a Message
 ![Reading a Message](https://drive.google.com/open?id=0B9fLfC3D3rCBUmRUX3hZSjdwQ1U)
@@ -25,4 +25,7 @@ Please look for screenshots here
 ![Reply Message](https://drive.google.com/open?id=0B9fLfC3D3rCBT1Rqd1Y2VEp3cFk)
 
 ## 9. Delete a Message
-![Delete Message](https://drive.google.com/open?id=0B9fLfC3D3rCBcUVFQWphMVBGeHc)
+![Delete Message](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-18-00.jpg)
+
+## 10. Unlocking a Message
+![Message unlocked](https://s3.us-east-2.amazonaws.com/beacon-project/Assignment+2+Intro+to+Beacons/Server/Homework+1+Message+Me+Screenshots/Screenshot_2017-09-21-16-17-20.jpg)
