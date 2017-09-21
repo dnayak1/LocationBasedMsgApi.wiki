@@ -10,5 +10,11 @@ Application's each operational request is authenticated by using jwt tokens whic
 
 ## LINKS-
 [Discover Features](https://github.com/dnayak1/LocationBasedMsgApi/wiki/Features)
+
+
+
 [Understand the Database](https://github.com/dnayak1/LocationBasedMsgApi/wiki/Database-Schema)
+
+
+
 [Current Project Status](https://github.com/dnayak1/LocationBasedMsgApi/wiki/Tasks-status)
